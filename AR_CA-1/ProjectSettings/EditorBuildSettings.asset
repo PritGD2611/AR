@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/SproutPop.unity
+    guid: 0f39ad29f313fcd4fb3a3dac56411c07
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 0
+    path: Assets/Scenes/Image.unity
+    guid: 923237f1a39d36343b8bafa3decc6a23
+  - enabled: 0
+    path: Assets/Scenes/Measurement.unity
+    guid: 391786d77d51df040807e03743fdd6f3
+  - enabled: 0
+    path: Assets/Scenes/Anchor.unity
+    guid: bf4e86c2be9953748a194e12fa3f6ec8
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 9afb7ed258e77894eae2f3ea50de84ea, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: b19305db5fc5f4a48aa05c29d93ac433, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: e73e7bbd89264da458d425e5114e03b8, type: 2}
+  m_UseUCBPForAssetBundles: 0
